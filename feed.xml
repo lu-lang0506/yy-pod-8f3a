@@ -7,13 +7,23 @@
     <link>https://lu-lang0506.github.io/yy-pod-8f3a/</link>
     <language>zh-cn</language>
     <description>把海外前沿英文播客与长视频精读拆解，零寒暄 15 分钟中文双人播客。</description>
-    <lastBuildDate>Thu, 31 Dec 2026 15:06:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:19:00 +0000</lastBuildDate>
     <atom:link href="https://lu-lang0506.github.io/yy-pod-8f3a/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>yy</itunes:author>
     <itunes:summary>把海外前沿英文播客与长视频精读拆解，零寒暄 15 分钟中文双人播客。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://lu-lang0506.github.io/yy-pod-8f3a/cover.jpg"/>
     <itunes:category text="Technology"/>
+    <item>
+      <title>EP06｜两小时AI神仙大辩论深聊：2027智能爆炸、中美协调、天才军队与验证成本真相</title>
+      <description>精读Dwarkesh Podcast 2026-11-27两小时深度辩论：AI 2027作者Daniel Kokotajlo正面交锋Epoch AI经济学家Ege Erdil。涵盖智能爆炸阈值、科研瓶颈、验证成本与经济扩散、中美算力军备与协调博弈，原片100分钟精炼25分钟深度对谈，零寒暄高密度。</description>
+      <itunes:summary>精读Dwarkesh Podcast 2026-11-27两小时深度辩论：AI 2027作者Daniel Kokotajlo正面交锋Epoch AI经济学家Ege Erdil。涵盖智能爆炸阈值、科研瓶颈、验证成本与经济扩散、中美算力军备与协调博弈，原片100分钟精炼25分钟深度对谈，零寒暄高密度。</itunes:summary>
+      <enclosure url="https://lu-lang0506.github.io/yy-pod-8f3a/episodes/20261127_dwarkesh_ai_debate.mp3" length="15928533" type="audio/mpeg"/>
+      <guid isPermaLink="false">podcast-cn-20261127_dwarkesh_ai_debate</guid>
+      <pubDate>Thu, 31 Dec 2026 15:19:00 +0000</pubDate>
+      <itunes:duration>24:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>EP05｜黄仁勋回归首访深聊：芯片只租不卖、超级专用智能与 60 人分布式管理</title>
       <description>原节目：No Priors 专访黄仁勋 (2026-12-22，原长 39 分钟)。沉浸深聊版（1.10x 提速、边聊边拆台、跨期对撞 DeepMind/Sergey Levine/Hugging Face）：拆透 AI 五层蛋糕、芯片保留所有权转向超级订阅制、五大开源矩阵与 SSI、以及 60 个直接下属为何不立太子却靠透明赋能高效运转。</description>

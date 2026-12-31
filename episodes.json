@@ -50,6 +50,15 @@
       "size_bytes": 8876901,
       "duration_sec": 825,
       "pub_ts": 1798729609
+    },
+    {
+      "guid": "podcast-cn-20261127_dwarkesh_ai_debate",
+      "filename": "20261127_dwarkesh_ai_debate.mp3",
+      "title": "EP06｜两小时AI神仙大辩论深聊：2027智能爆炸、中美协调、天才军队与验证成本真相",
+      "summary": "精读Dwarkesh Podcast 2026-11-27两小时深度辩论：AI 2027作者Daniel Kokotajlo正面交锋Epoch AI经济学家Ege Erdil。涵盖智能爆炸阈值、科研瓶颈、验证成本与经济扩散、中美算力军备与协调博弈，原片100分钟精炼25分钟深度对谈，零寒暄高密度。",
+      "size_bytes": 15928533,
+      "duration_sec": 1480,
+      "pub_ts": 1798730340
     }
   ]
 }
