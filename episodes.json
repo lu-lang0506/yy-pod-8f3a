@@ -41,6 +41,15 @@
       "size_bytes": 6950445,
       "duration_sec": 629,
       "pub_ts": 1798728755
+    },
+    {
+      "guid": "podcast-cn-20261222_jensen_huang_nvidia",
+      "filename": "20261222_jensen_huang_nvidia.mp3",
+      "title": "EP05｜黄仁勋回归首访深聊：芯片只租不卖、超级专用智能与 60 人分布式管理",
+      "summary": "原节目：No Priors 专访黄仁勋 (2026-12-22，原长 39 分钟)。沉浸深聊版（1.10x 提速、边聊边拆台、跨期对撞 DeepMind/Sergey Levine/Hugging Face）：拆透 AI 五层蛋糕、芯片保留所有权转向超级订阅制、五大开源矩阵与 SSI、以及 60 个直接下属为何不立太子却靠透明赋能高效运转。",
+      "size_bytes": 8876901,
+      "duration_sec": 825,
+      "pub_ts": 1798729609
     }
   ]
 }
