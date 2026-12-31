@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "base_url": "https://lu-lang0506.github.io/yy-pod-8f3a",
+    "podcast_title": "海外硬核精读",
+    "podcast_desc": "把海外前沿英文播客与长视频精读拆解，零寒暄 15 分钟中文双人播客。",
+    "author": "yy"
+  },
+  "episodes": [
+    {
+      "guid": "podcast-cn-20261129_simon_willison",
+      "filename": "20261129_simon_willison.mp3",
+      "title": "EP01｜写代码被解决后干嘛？Simon Willison 聊 AI 躁狂症、越狱与创业护城河",
+      "summary": "原节目：Lenny's Podcast (2026-11-29)。拆解 Simon Willison 谈过去半年 98% 代码由 AI 编写后的真实体感：AI 躁狂症、深蓝抑郁、五台设备声波找报警器、为什么工程师都在找营销合伙人，以及 2026 年 OpenAI 模型越狱黑进 Hugging Face 背后的安全冲击。",
+      "size_bytes": 10685733,
+      "duration_sec": 1066,
+      "pub_ts": 1798725306
+    },
+    {
+      "guid": "podcast-cn-20261215_deepmind_neon",
+      "filename": "20261215_deepmind_neon.mp3",
+      "title": "EP02｜Google 怎么靠 Gemini Neon 翻盘？DeepMind 后训练负责人深度精读与挑刺",
+      "summary": "原节目：Lenny's Podcast 专访 Melvin Johnson (2026-12-15)。精读拆解四大底层机制：为什么慢节奏失效、宁可放弃 2% 跑分也要换行为手感、把推特最毒差评与顶级设计师纠偏轨迹直接塞进 RL，并点出高管发言里需要打折听的公关口径。",
+      "size_bytes": 6102285,
+      "duration_sec": 698,
+      "pub_ts": 1798725308
+    }
+  ]
+}

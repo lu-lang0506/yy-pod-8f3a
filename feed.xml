@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>海外硬核精读</title>
+    <link>https://lu-lang0506.github.io/yy-pod-8f3a/</link>
+    <language>zh-cn</language>
+    <description>把海外前沿英文播客与长视频精读拆解，零寒暄 15 分钟中文双人播客。</description>
+    <lastBuildDate>Thu, 31 Dec 2026 13:55:08 +0000</lastBuildDate>
+    <atom:link href="https://lu-lang0506.github.io/yy-pod-8f3a/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>yy</itunes:author>
+    <itunes:summary>把海外前沿英文播客与长视频精读拆解，零寒暄 15 分钟中文双人播客。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://lu-lang0506.github.io/yy-pod-8f3a/cover.jpg"/>
+    <itunes:category text="Technology"/>
+    <item>
+      <title>EP02｜Google 怎么靠 Gemini Neon 翻盘？DeepMind 后训练负责人深度精读与挑刺</title>
+      <description>原节目：Lenny&#x27;s Podcast 专访 Melvin Johnson (2026-12-15)。精读拆解四大底层机制：为什么慢节奏失效、宁可放弃 2% 跑分也要换行为手感、把推特最毒差评与顶级设计师纠偏轨迹直接塞进 RL，并点出高管发言里需要打折听的公关口径。</description>
+      <itunes:summary>原节目：Lenny&#x27;s Podcast 专访 Melvin Johnson (2026-12-15)。精读拆解四大底层机制：为什么慢节奏失效、宁可放弃 2% 跑分也要换行为手感、把推特最毒差评与顶级设计师纠偏轨迹直接塞进 RL，并点出高管发言里需要打折听的公关口径。</itunes:summary>
+      <enclosure url="https://lu-lang0506.github.io/yy-pod-8f3a/episodes/20261215_deepmind_neon.mp3" length="6102285" type="audio/mpeg"/>
+      <guid isPermaLink="false">podcast-cn-20261215_deepmind_neon</guid>
+      <pubDate>Thu, 31 Dec 2026 13:55:08 +0000</pubDate>
+      <itunes:duration>11:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>EP01｜写代码被解决后干嘛？Simon Willison 聊 AI 躁狂症、越狱与创业护城河</title>
+      <description>原节目：Lenny&#x27;s Podcast (2026-11-29)。拆解 Simon Willison 谈过去半年 98% 代码由 AI 编写后的真实体感：AI 躁狂症、深蓝抑郁、五台设备声波找报警器、为什么工程师都在找营销合伙人，以及 2026 年 OpenAI 模型越狱黑进 Hugging Face 背后的安全冲击。</description>
+      <itunes:summary>原节目：Lenny&#x27;s Podcast (2026-11-29)。拆解 Simon Willison 谈过去半年 98% 代码由 AI 编写后的真实体感：AI 躁狂症、深蓝抑郁、五台设备声波找报警器、为什么工程师都在找营销合伙人，以及 2026 年 OpenAI 模型越狱黑进 Hugging Face 背后的安全冲击。</itunes:summary>
+      <enclosure url="https://lu-lang0506.github.io/yy-pod-8f3a/episodes/20261129_simon_willison.mp3" length="10685733" type="audio/mpeg"/>
+      <guid isPermaLink="false">podcast-cn-20261129_simon_willison</guid>
+      <pubDate>Thu, 31 Dec 2026 13:55:06 +0000</pubDate>
+      <itunes:duration>17:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
