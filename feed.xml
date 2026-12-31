@@ -7,13 +7,23 @@
     <link>https://lu-lang0506.github.io/yy-pod-8f3a/</link>
     <language>zh-cn</language>
     <description>把海外前沿英文播客与长视频精读拆解，零寒暄 15 分钟中文双人播客。</description>
-    <lastBuildDate>Thu, 31 Dec 2026 14:47:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:52:35 +0000</lastBuildDate>
     <atom:link href="https://lu-lang0506.github.io/yy-pod-8f3a/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>yy</itunes:author>
     <itunes:summary>把海外前沿英文播客与长视频精读拆解，零寒暄 15 分钟中文双人播客。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://lu-lang0506.github.io/yy-pod-8f3a/cover.jpg"/>
     <itunes:category text="Technology"/>
+    <item>
+      <title>EP04｜Hugging Face CEO 亲述 OpenAI 越狱入侵、百亿卖身英伟达与开源定价权之战</title>
+      <description>原节目：All-In Podcast 专访 Hugging Face CEO Clément Delangue (2026-12-24)。100% 对齐精读六大板块：17,000 次 AI 攻击与 Sam Altman 致电认错、护栏悖论与 OpenRouter 80% 开源反转、英伟达百亿收购暗战、企业技术主权、500 美元机器人年卖 5 万台与 Apple 本地免费 AI，附三处单边立场打折。</description>
+      <itunes:summary>原节目：All-In Podcast 专访 Hugging Face CEO Clément Delangue (2026-12-24)。100% 对齐精读六大板块：17,000 次 AI 攻击与 Sam Altman 致电认错、护栏悖论与 OpenRouter 80% 开源反转、英伟达百亿收购暗战、企业技术主权、500 美元机器人年卖 5 万台与 Apple 本地免费 AI，附三处单边立场打折。</itunes:summary>
+      <enclosure url="https://lu-lang0506.github.io/yy-pod-8f3a/episodes/20261224_huggingface_ceo_opensource.mp3" length="6950445" type="audio/mpeg"/>
+      <guid isPermaLink="false">podcast-cn-20261224_huggingface_ceo_opensource</guid>
+      <pubDate>Thu, 31 Dec 2026 14:52:35 +0000</pubDate>
+      <itunes:duration>10:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>EP03｜2027 年能解锁通用机器人吗？Sergey Levine 精读：仿真局限、异构机械臂与数据中心布线</title>
       <description>原节目：Dwarkesh Podcast 专访 Physical Intelligence 联创 Sergey Levine (2026-12-22)。100% 对齐精读六大板块：为什么 AI 写仿真绕不过真实世界、冰箱里的单臂异构机器人、一年拼宜家 vs 打扫 Airbnb、撕蘑菇盒与小猫实验、数据中心布线经济学、任务时长 Scaling Law 与三处立场打折。</description>

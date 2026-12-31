@@ -32,6 +32,15 @@
       "size_bytes": 6885237,
       "duration_sec": 625,
       "pub_ts": 1798728424
+    },
+    {
+      "guid": "podcast-cn-20261224_huggingface_ceo_opensource",
+      "filename": "20261224_huggingface_ceo_opensource.mp3",
+      "title": "EP04｜Hugging Face CEO 亲述 OpenAI 越狱入侵、百亿卖身英伟达与开源定价权之战",
+      "summary": "原节目：All-In Podcast 专访 Hugging Face CEO Clément Delangue (2026-12-24)。100% 对齐精读六大板块：17,000 次 AI 攻击与 Sam Altman 致电认错、护栏悖论与 OpenRouter 80% 开源反转、英伟达百亿收购暗战、企业技术主权、500 美元机器人年卖 5 万台与 Apple 本地免费 AI，附三处单边立场打折。",
+      "size_bytes": 6950445,
+      "duration_sec": 629,
+      "pub_ts": 1798728755
     }
   ]
 }
